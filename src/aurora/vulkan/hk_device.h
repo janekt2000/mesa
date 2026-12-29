@@ -310,6 +310,9 @@ struct hk_device {
     * aliasing. */
    uint64_t image_va_alias_gen;
 
+   /* Distinguish recycled descriptor sets during deferred UAB resolution. */
+   uint64_t desc_set_alloc_gen;
+
    /* Monotonic atomic counters and active-writer counts tracking updates,
     * copies, frees, and pool resets on UPDATE_AFTER_BIND descriptor sets.
     * Snapshotted when reading UAB descriptors at draw record time and
